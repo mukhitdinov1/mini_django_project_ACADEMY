@@ -1,0 +1,16 @@
+*{
+    background-color:slategray;
+}
+.batman{
+width:250px;
+margin-top: 50px;
+margin-bottom: 50px;
+}
+.a_link{
+    color: darkgreen;
+    font-weight: bold;
+    font-size: 30px;
+}
+.teacher_img,.def_img{
+    width: 150px;
+}
