@@ -1,19 +1,24 @@
-{%extends 'base.html'%}
+{% extends 'base.html' %}
 {% load static %}
-{%block title %} home page {%endblock%}
+{% block title %}Home Page{% endblock title %}
 
 
-{%block content %}
-<img class='batman' src="{%static 'images/batman.png'%}" alt="">
-<h1>Kurslar</h1>
+{% block content %}
+<div class="container">
+    <h1 class="text-center my-4"><u>Kurslar</u></h1>
+<div class="row">
+    {% for kurs in kurslar %}
+        <div class=" col">
+<section class="card" style="max-width: 320px">
 
-
-    {%for kurs in kurslar%}
-    <h4 class='border'>{{kurs.name}}</h4>
-    <h4 class='border'>{{kurs.price}}</h4>
-    <h4  class='border'>{{kurs.description}}</h4>
-    <h4  class='border'>{{kurs.author}}</h4>
+  <div class="card-body">
+    <h4 class="card-title">{{ kurs.name }}</h4>
+    <p class="card-text">{{ kurs.description }}</p>
+    <a href="{% url 'course_detail' kurs.pk %}" class="btn-solid theme-primary">Detail Page</a>
+  </div>
+</section>
+        </div>
     {% endfor %}
-    
-
-{%endblock content%}
+</div>
+</div>
+{% endblock content %}

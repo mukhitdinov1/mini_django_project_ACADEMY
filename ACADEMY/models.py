@@ -25,3 +25,12 @@ class Course(models.Model):
     
     def __str__(self):
         return f'{self.name}'
+    
+class Application(models.Model):
+    client_name = models.CharField(max_length=100)
+    phone_number = models.IntegerField(default=0,help_text='998900082012')
+    course =  models.ForeignKey(Course,on_delete=models.SET_NULL,null=True)
+    comment =models.TextField()
+    
+    def __str__(self):
+        return f'{self.client_name} - {self.phone_number}'    

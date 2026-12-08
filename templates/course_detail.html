@@ -1,0 +1,15 @@
+{%extends 'base.html'%}
+{%block title%}
+{{course.name}}
+{%endblock title%}
+{%block content%}
+<div class='container border p-4 bg-1 rounded'>
+    <h1>{{course.name}}</h1>
+    <p>{{course.description}}</p>
+    <p>
+        Teachers : <span class='badge badge-subtle theme-inverse'>{{course.teacher}}</span>
+        Price : <span class='badge badge-subtle theme-inverse'>{{course.price}}</span>
+    </p>
+    <a class='btn-outline theme-inverse' href="{%url 'home'%}">back to home</a>
+</div>
+{%endblock content%}
