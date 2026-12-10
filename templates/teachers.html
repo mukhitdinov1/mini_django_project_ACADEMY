@@ -5,16 +5,23 @@
 
 
 {%block content %}
-
+<div class="container">
+<h1 class="text-center mb-4 fw-bold"><u>O'qituvchilar</u></h1>
+<div class="row g-4">
 {%for oqituvchi in oqituvchilar%}
-<h4 class='border'>{{oqituvchi.name}}</h4>
-<h4  class='border'>{{oqituvchi.description}}</h4>
+<div class="col-12 col-md-6 col-lg-4">
+<div class="card h-100 shadow-sm text-center p-3">
 {%if oqituvchi.avatar%}
-<img class='teacher_img' src="{{oqituvchi.avatar.url}}" alt="">
+<img class='teacher_img mx-auto mb-3' src="{{oqituvchi.avatar.url}}" alt="">
 {%else%}
-<img class='def_img' src="{%static 'images/account.png'%}" alt="">
+<img class='def_img mx-auto mb-3' src="{%static 'images/account.png'%}" alt="">
 
 {% endif %}
-
+<h4 class='card-title'>{{oqituvchi.name}}</h4>
+<p class='card-text text-secondary'>{{oqituvchi.description}}</p>
+</div>
+</div>
 {% endfor %}
+</div>
+</div>
 {%endblock content%}

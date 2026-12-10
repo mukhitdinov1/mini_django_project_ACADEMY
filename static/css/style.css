@@ -1,16 +1,26 @@
-*{
-    background-color:slategray;
+body {
+    background-color: #f1f3f6;
 }
-.batman{
-width:250px;
-margin-top: 50px;
-margin-bottom: 50px;
+.batman {
+    width: 250px;
+    margin-top: 50px;
+    margin-bottom: 50px;
 }
-.a_link{
-    color: darkgreen;
+.a_link {
+    color: #ffffff;
     font-weight: bold;
-    font-size: 30px;
+    font-size: 22px;
+    text-decoration: none;
+    transition: color 0.2s;
 }
-.teacher_img,.def_img{
+.a_link:hover {
+    color: #ffc107;
+}
+.teacher_img, .def_img {
     width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #0d6efd;
+    display: block;
 }

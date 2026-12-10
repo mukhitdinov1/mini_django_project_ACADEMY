@@ -31,6 +31,8 @@ class Application(models.Model):
     phone_number = models.IntegerField(default=0,help_text='998900082012')
     course =  models.ForeignKey(Course,on_delete=models.SET_NULL,null=True)
     comment =models.TextField()
+    time = models.DateTimeField(auto_now_add=True,null=True)
+    
     
     def __str__(self):
         return f'{self.client_name} - {self.phone_number}'    

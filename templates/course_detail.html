@@ -3,13 +3,14 @@
 {{course.name}}
 {%endblock title%}
 {%block content%}
-<div class='container border p-4 bg-1 rounded'>
-    <h1>{{course.name}}</h1>
-    <p>{{course.description}}</p>
-    <p>
-        Teachers : <span class='badge badge-subtle theme-inverse'>{{course.teacher}}</span>
-        Price : <span class='badge badge-subtle theme-inverse'>{{course.price}}</span>
+<div class='container bg-white border shadow rounded-4 p-4 p-md-5'>
+    <h1 class="display-5 fw-bold mb-3">{{course.name}}</h1>
+    <p class="lead text-secondary">{{course.description}}</p>
+    <hr>
+    <p class="fs-5">
+        Teachers : <span class='badge text-bg-primary'>{{course.teacher}}</span>
+        Price : <span class='badge text-bg-success'>{{course.price}}</span>
     </p>
-    <a class='btn-outline theme-inverse' href="{%url 'home'%}">back to home</a>
+    <a class='btn btn-outline-dark' href="{%url 'home'%}">← back to home</a>
 </div>
 {%endblock content%}
